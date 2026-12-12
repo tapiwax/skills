@@ -1,0 +1,14 @@
+interface:
+  display_name: Feature Prototype Standard
+  short_description: Design complete feature flows, states, and handoff
+  default_prompt: Use $design-feature-prototypes to build an interactive feature prototype
+    with reviewable screens, states, design rationale, and implementation handoff.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

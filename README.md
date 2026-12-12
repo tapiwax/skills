@@ -1,5 +1,7 @@
 # Skills
 
+![Skills banner with a poodle on a green postage stamp](assets/banner.webp)
+
 Reusable agent skills for designing and reviewing software.
 
 The install commands let you choose your agent or agents when prompted. If your agent supports the Agent Skills format and requires manual installation, copy the entire folder for the skill you want into the skills directory documented by your agent.

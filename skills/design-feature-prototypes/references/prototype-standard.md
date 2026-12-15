@@ -35,8 +35,8 @@ Use these measured benchmark values as starting points for a similar operational
 
 | Primitive | Default |
 | --- | --- |
-| Outer review shell | Maximum width 1240 px; side padding at least 16 px |
-| Product frame | Maximum width 760 px; fine border; 12 px radius; restrained shadow |
+| Outer review shell | Use the available width for the live preview; give surrounding controls comfortable gutters |
+| Product frame | Width follows the selected preview mode; fine border; 12 px radius; restrained shadow |
 | Focused product content | Maximum width 640 px; approximately 20 px side padding, 24 px vertical padding, 16 px section gaps |
 | Annotation column | Approximately 300 px; stack below the product when space is limited |
 | Dialog | Maximum width 460 px; contained scrolling; visible actions |
@@ -69,7 +69,13 @@ Check actual contrast and legibility in the rendered composition; copied tokens 
 
 Keep neutral surfaces dominant. Use semantic colour for meaning and include text or icons so meaning does not depend on colour. Avoid decorative dashboards, oversized headings, gratuitous gradients, or cards around every sentence. Preserve space for the decision the user is making.
 
-Adapt widths for real feature needs. A bulk-data editor may need a broad table; a comparison may need two columns. Explain the departure in Concepts. Do not shrink the whole interactive UI to force it into a narrow frame. Make tables scroll within their own container and keep actions reachable. At small widths, wrap controls, break long paths, stack notes and form groups, and avoid a fixed minimum height that traps important content.
+### Preview viewport
+
+Place the viewport selector in the live Prototype tab's review controls. **Available space** fills the preview region as it grows or shrinks, with no benchmark-derived frame width or height cap. **Tablet** and **Phone** use representative widths for the target devices, such as 768 px and 390 px. Treat these widths as upper bounds when the host is narrower. Let each layout use the height it needs and keep content and actions reachable through scrolling.
+
+Make the product respond to its actual preview width using container queries or an equivalent isolated viewport. Switch layouts at normal text and control sizes. Keep the viewport choice in review state so resizing preserves the active route, form drafts, and in-flight operations. Keep the selector reachable outside the product and let annotations stack below it when space is tight.
+
+Adapt content widths for the feature. A bulk-data editor may need a broad table; a comparison may need two columns. Give wide tables their own scroll container. At small widths, wrap controls, break long paths, and stack form groups.
 
 ## 3. State and action contracts
 

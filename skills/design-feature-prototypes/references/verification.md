@@ -61,7 +61,9 @@ For recovery flows, test unchanged, successfully undone, and unconfirmed/unavail
 
 ## 4. Presentation and accessibility
 
-Inspect at a normal desktop size and at a narrow size around 375–390 px, adjusting for the intended device. Check a short viewport if the UI uses a fixed-height product frame. Inspect light and dark themes and long names, paths, or field values.
+Use the review selector to switch between Available space, Tablet, and Phone while the browser window stays wide. Verify that the product reflows at each preview width, including dialogs and fixed or sticky controls. Resize the host window to confirm that Available space follows it and that Tablet and Phone fit when the host is narrower than their preset widths. Check a short host window for reachable actions and usable scrolling.
+
+Operate the selector by keyboard and confirm the active choice is apparent. Switch modes with a draft open and, where applicable, during a simulated operation. Verify that the route, draft, and operation continue across the switch. Inspect light and dark themes and long names, paths, or field values.
 
 Check that:
 

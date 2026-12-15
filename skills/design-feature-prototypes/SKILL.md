@@ -47,7 +47,7 @@ Separate:
 
 1. **Product state:** saved settings, records, attempts, durable results, operation identity and outcomes.
 2. **Interaction state:** route, active step, editable draft, errors, selected row, dialog and focus return target.
-3. **Review state:** chosen fixture, fault injection, jump controls, annotations, theme and concept comparison.
+3. **Review state:** chosen fixture, fault injection, jump controls, annotations, theme, preview viewport and concept comparison.
 
 Use explicit actions or transitions and derived view models. Do not maintain contradictory status strings in separate screens. Render the live view and screen catalogue from the same components with distinct ID prefixes. Use the same data and scenario for compared concepts.
 
@@ -75,7 +75,7 @@ Keep these sections in one navigable artifact unless the user explicitly narrows
 
 | Section | Required result |
 | --- | --- |
-| **Prototype** | A coherent working feature. Put scenario selection, path selection, fault injection, step jumps, reset, theme and annotation controls outside the product. Expose all material branches without making the reviewer replay unrelated steps. |
+| **Prototype** | A coherent working feature. Put scenario selection, path selection, fault injection, step jumps, reset, theme and annotation controls outside the product. Provide an accessible preview viewport selector with **Available space** (default), **Tablet**, and **Phone**. Keep the current screen, drafts, and running operations intact when switching. Expose all material branches without making the reviewer replay unrelated steps. |
 | **Screens and flows** | A grouped, captioned catalogue of meaningful screens, steps, state variants and outcomes. Explain what changes and why. Generate snapshots from shared renderers, make them non-interactive, and provide a separate review action to open a relevant live scenario where helpful. |
 | **Concepts** | A reasoned composition decision. When the structure is open, compare a recommended approach with two materially different alternatives using the same task, data and state. State benefits, costs, and job-based criteria. When the user has fixed the structure, document that constraint and the consequential decisions instead of manufacturing alternatives. |
 | **Handoff notes** | Tables covering visibility rules, state priority and transitions, action guards and consequences, required data and its provenance, implementation invariants, simulation boundaries, and assumptions or decisions to confirm. Tie each important rule to a concrete screen or state. |
@@ -99,7 +99,7 @@ Show only annotations relevant to the current screen. Associate notes and target
 
 Use [verification](references/verification.md) to select a small, consequential test set. Inspect the actual rendered artifact through available browser or preview tools. Exercise each distinct flow and its meaningful failures, including return and recovery. Check console errors, reset reliability, draft preservation, and agreement between prototype, catalogue, annotations, and handoff.
 
-Inspect the normal desktop view, a narrow viewport, both supported themes, keyboard operation, dialog behaviour, long content, and reduced motion. Verify external dependencies if any; prefer a fully self-contained artifact that opens without network access. Do not equate source inspection or DOM testing with visual validation.
+Exercise all three preview modes from the live Prototype tab, including in a narrow host window. Inspect both supported themes, keyboard operation, dialog behaviour, long content, and reduced motion. Verify external dependencies if any; prefer a fully self-contained artifact that opens without network access. Do not equate source inspection or DOM testing with visual validation.
 
 When browser access is unavailable, perform the checks that are possible, report the missing visual or interaction evidence, and avoid claiming that it was verified. Fix observed defects before delivery. Stop adding optional tests once the material behaviours and presentation are sufficiently checked.
 

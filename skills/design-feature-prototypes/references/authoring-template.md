@@ -31,7 +31,7 @@ Use the following hierarchy as the default. Adapt its dimensions using the const
 | Concepts | Recommended composition, meaningful alternatives, benefits/costs, user-job comparison |
 | Handoff | Visibility, states, transitions, data, invariants, simulation boundaries, open decisions |
 
-Keep the prototype controls outside the product frame. Keep the product understandable with annotations turned off.
+Keep the prototype controls outside the product frame. Include a viewport selector with Available space as the default, plus Tablet and Phone. Store the choice as a review preference and apply it to the live frame without resetting product or interaction state. Keep the product understandable with annotations turned off.
 
 ## State registries
 

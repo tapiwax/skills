@@ -111,7 +111,7 @@ Do not reproduce these limitations merely because the user considers the design 
 | Some fields lack consistent error associations and focus restoration is incomplete | Apply labels, invalid/described-by semantics, modal focus containment and opener return consistently |
 | Restore progress lacks the fuller semantics used by backup progress | Expose meaningful stage/progress state accessibly |
 | Gallery previews are reduced and inert | Provide readable captions and a way to inspect the corresponding live state |
-| Fixed minimum product height and viewport-based columns may constrain small embedded views | Verify actual narrow/short/container layouts and keep actions reachable |
+| Fixed minimum product height and browser-width breakpoints can constrain embedded views | Use the live preview viewport modes described in [the prototype standard](prototype-standard.md) and keep actions reachable in narrow and short views |
 | Google Fonts and a runtime Tailwind CDN are external dependencies | Make new default artifacts dependency-free or package needed assets; verify actual loading |
 
 Use these as quality checks, not as a reason to discard the benchmark. Preserve its design intelligence while improving the reliability and clarity of its reusable implementation patterns.
